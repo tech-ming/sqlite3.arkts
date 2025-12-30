@@ -1,6 +1,27 @@
+# 依赖和模块
 /node_modules
 /oh_modules
+
+# DevEco Studio 生成文件
 /.preview
 /build
 /.cxx
 /.test
+
+# OpenSSL 编译产物
+/src/main/cpp/openssl/
+
+# IDE 配置文件
+/.idea/
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# CMake 缓存
+CMakeCache.txt
+cmake-build-*/
+
+# 本地配置
+local.properties
